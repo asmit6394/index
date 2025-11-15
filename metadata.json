@@ -1,0 +1,5 @@
+{
+  "name": "Veritas: AI Fact-Checker",
+  "description": "An AI-powered fact-checking tool that verifies information from text, URLs, or images using Google Search grounding for up-to-date and accurate analysis. Get a clear verdict, a detailed explanation, and sourced links.",
+  "requestFramePermissions": []
+}
